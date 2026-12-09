@@ -46,6 +46,21 @@ a {
   text-decoration: none;
 }
 
+p {
+  color: var(--color-muted);
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+}
+
+.accent {
+  color: var(--color-accent);
+}
+
+
 section,
 .site-header,
 .site-footer {
@@ -105,4 +120,63 @@ section,
 
 .main-nav a:hover {
   color: var(--color-accent);
+}
+
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+
+.hero h1 {
+  font-size: 2rem;
+}
+
+.email-form {
+  display: flex;
+  max-width: 30rem;
+  margin: 1.5rem auto 0;
+  border: 1px solid var(--color-muted);
+  border-radius: var(--radius-pill);
+  padding: 0.25rem;
+}
+
+.email-form input {
+  flex: 1;
+  min-width: 0;
+  background: none;
+  border: 0;
+  color: var(--color-text);
+  padding: 0 1rem;
+  font: inherit;
+}
+
+.email-form:has(input:user-invalid) {
+  border-color: var(--color-error);
+}
+
+button,
+.button {
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+  border: 0;
+  border-radius: var(--radius-pill);
+  padding: 0.6rem 1.25rem;
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+  cursor: pointer;
+}
+
+button:hover,
+.button:hover {
+  opacity: 0.85;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
 }
