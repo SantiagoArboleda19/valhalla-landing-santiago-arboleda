@@ -31,8 +31,78 @@ body {
   line-height: 1.5;
 }
 
-/* Mobile-first: los estilos base son para celular.
-   El breakpoint corporativo se usa así (las variables no funcionan en media queries): */
-@media (min-width: 913px) {
-  /* estilos de tablet/escritorio */
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+section,
+.site-header,
+.site-footer {
+  padding: 2rem 1.25rem;
+}
+
+/* ===== Header =====*/
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.25rem;
+  text-decoration: none;
+}
+
+.menu-toggle {
+  position: absolute;
+  opacity: 0;
+}
+
+.menu-button {
+  cursor: pointer;
+  border: 1px solid var(--color-muted);
+  border-radius: var(--radius-pill);
+  padding: 0.4rem 1rem;
+}
+
+.menu-toggle:focus-visible+.menu-button {
+  outline: 2px solid var(--color-accent);
+}
+
+.main-nav {
+  display: none;
+  width: 100%;
+}
+
+.menu-toggle:checked~.main-nav {
+  display: block;
+}
+
+.main-nav ul {
+  list-style: none;
+  margin: 1rem 0 0;
+  padding: 0;
+}
+
+.main-nav a {
+  display: block;
+  padding: 0.5rem 0;
+  text-decoration: none;
+}
+
+.main-nav a:hover {
+  color: var(--color-accent);
 }
