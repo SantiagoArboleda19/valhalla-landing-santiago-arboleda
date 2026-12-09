@@ -1,0 +1,38 @@
+:root {
+  /* Colores (tokens obligatorios) */
+  --color-bg: #0D121C;
+  --color-surface: #1C2333;
+  --color-footer: #1E293B;
+  --color-accent: #D6F98A;      /* ver nota abajo */
+  --color-text: #FFFFFF;
+  --color-muted: #8A93A6;
+  --color-on-accent: #0D121C;
+  --color-error: #FF6B6B;
+
+  /* Tipografía */
+  --font-main: "Inter", sans-serif;
+
+  /* Radios */
+  --radius-pill: 999px;
+  --radius-card: 24px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-main);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.5;
+}
+
+/* Mobile-first: los estilos base son para celular.
+   El breakpoint corporativo se usa así (las variables no funcionan en media queries): */
+@media (min-width: 913px) {
+  /* estilos de tablet/escritorio */
+}
