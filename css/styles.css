@@ -181,23 +181,7 @@ button:hover,
   outline-offset: 2px;
 }
 
-/* ===== SERVICES ===== */
-.service-list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-.service-list li {
-  margin-bottom: 1.5rem;
-}
-
-.service-list h3 {
-  color: var(--color-accent);
-  margin: 0;
-}
-
-/* Etiquetas y bloques de dos columnas */
+/* ===== ABOUT ===== */
 .tag {
   display: inline-block;
   background: var(--color-surface);
@@ -216,4 +200,24 @@ button:hover,
   border-radius: var(--radius-card);
   width: 100%;
 }
+
+/* ===== SERVICES ===== */
+.service-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.service-list li {
+  margin-bottom: 1.5rem;
+}
+
+.service-list h3 {
+  color: var(--color-accent);
+  margin: 0;
+}
+
+
+
+
 
