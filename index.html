@@ -77,36 +77,69 @@
         </section>
 
         <section class="faq two-columns" id="faq">
-      <div class="faq-list">
-        <h2 class="faq-title">Preguntas frecuentes</h2>
-        <details>
-          <summary>¿Cómo me registro en el servicio?</summary>
-          <p>Déjanos tu correo y un asesor te contactará en menos de 24 horas.</p>
-        </details>
-        <details>
-          <summary>¿Qué debo preparar antes de empezar?</summary>
-          <p>Acceso de lectura a tu repositorio y una breve descripción de tu producto.</p>
-        </details>
-        <details>
-          <summary>¿Mi empresa necesita un equipo técnico propio?</summary>
-          <p>No. Nuestro reporte está pensado para que cualquier persona del negocio entienda las prioridades.</p>
-        </details>
-      </div>
-      <div>
-        <h2>¿Cómo podemos ayudarte?</h2>
-        <p>Suscríbete a nuestro boletín y recibe novedades sobre seguridad y buenas prácticas.</p>
-        <form class="email-form" action="#faq">
-          <input type="email" name="newsletter-email" placeholder="tucorreo@ejemplo.com"
-            aria-label="Correo para el boletín" required>
-          <button type="submit">Suscribirme</button>
-        </form>
-      </div>
-    </section>
+            <div class="faq-list">
+                <h2 class="faq-title">Preguntas frecuentes</h2>
+                <details>
+                    <summary>¿Cómo me registro en el servicio?</summary>
+                    <p>Déjanos tu correo y un asesor te contactará en menos de 24 horas.</p>
+                </details>
+                <details>
+                    <summary>¿Qué debo preparar antes de empezar?</summary>
+                    <p>Acceso de lectura a tu repositorio y una breve descripción de tu producto.</p>
+                </details>
+                <details>
+                    <summary>¿Mi empresa necesita un equipo técnico propio?</summary>
+                    <p>No. Nuestro reporte está pensado para que cualquier persona del negocio entienda las prioridades.
+                    </p>
+                </details>
+            </div>
+            <div>
+                <h2>¿Cómo podemos ayudarte?</h2>
+                <p>Suscríbete a nuestro boletín y recibe novedades sobre seguridad y buenas prácticas.</p>
+                <form class="email-form" action="#faq">
+                    <input type="email" name="newsletter-email" placeholder="tucorreo@ejemplo.com"
+                        aria-label="Correo para el boletín" required>
+                    <button type="submit">Suscribirme</button>
+                </form>
+            </div>
+        </section>
 
-        <section id="testimonials" class="testimonials" aria-labelledby="testimonials-title">
-            <h2 id="testimonials-title">What Our Clients Say</h2>
-            <!-- 3 <article> elements with ids testimonial-1, testimonial-2, testimonial-3 -->
-            <!-- 3 indicator links pointing to those ids -->
+        <section class="testimonials" id="testimonials">
+            <span class="tag">Testimonios</span>
+            <h2>Lo que dicen nuestros clientes</h2>
+
+            <div class="carousel">
+                <article class="card" id="testimonial-1">
+                    <img src="assets/img/avatar-1.jpg" alt="" width="48" height="48">
+                    <h3>Amelia Ortiz</h3>
+                    <p class="role">Gerente general</p>
+                    <blockquote>Encontraron en una semana problemas que llevábamos meses sin ver. El reporte fue
+                        clarísimo.
+                    </blockquote>
+                </article>
+                <article class="card" id="testimonial-2">
+                    <img src="assets/img/avatar-2.jpg" alt="" width="48" height="48">
+                    <h3>Jacobo Restrepo</h3>
+                    <p class="role">CTO</p>
+                    <blockquote>Su revisión nos ayudó a lanzar la nueva versión sin incidentes. Ahora auditamos cada
+                        trimestre.
+                    </blockquote>
+                </article>
+                <article class="card" id="testimonial-3">
+                    <img src="assets/img/avatar-3.jpg" alt="" width="48" height="48">
+                    <h3>Mariana Quintero</h3>
+                    <p class="role">Líder de producto</p>
+                    <blockquote>Por fin un reporte técnico que todo el equipo entiende. Las prioridades quedaron claras
+                        desde el
+                        día uno.</blockquote>
+                </article>
+            </div>
+
+            <nav class="dots" aria-label="Testimonios">
+                <a href="#testimonial-1" aria-label="Testimonio 1">1</a>
+                <a href="#testimonial-2" aria-label="Testimonio 2">2</a>
+                <a href="#testimonial-3" aria-label="Testimonio 3">3</a>
+            </nav>
         </section>
     </main>
 

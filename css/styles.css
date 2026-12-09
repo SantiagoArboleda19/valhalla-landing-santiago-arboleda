@@ -23,6 +23,10 @@
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   margin: 0;
   font-family: var(--font-main);
@@ -219,7 +223,6 @@ button:hover,
 
 /* ===== FAQ ===== */
 
-/* Preguntas */
 details {
   border-bottom: 1px solid var(--color-surface);
   padding: 0.75rem 0;
@@ -229,3 +232,79 @@ summary {
   cursor: pointer;
 }
 
+/* ===== TESTIMONIALS ===== */
+details {
+  border-bottom: 1px solid var(--color-surface);
+  padding: 0.75rem 0;
+}
+
+summary {
+  cursor: pointer;
+}
+
+/* TESTIMONIALS */
+.carousel {
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+
+.card {
+  flex: 0 0 85%;
+  scroll-snap-align: start;
+  background: var(--color-surface);
+  border-radius: var(--radius-card);
+  padding: 1.5rem;
+}
+
+.card:first-child {
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+}
+
+.card:first-child p,
+.card:first-child blockquote {
+  color: var(--color-on-accent);
+}
+
+.card img {
+  border-radius: 50%;
+}
+
+.card h3 {
+  margin: 0.5rem 0 0;
+}
+
+.role {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+blockquote {
+  margin: 1rem 0 0;
+  color: var(--color-muted);
+}
+
+.dots {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.dots a {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  background: var(--color-surface);
+  display: grid;
+  place-items: center;
+  text-decoration: none;
+}
+
+.dots a:hover {
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+}
