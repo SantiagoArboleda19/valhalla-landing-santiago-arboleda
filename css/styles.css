@@ -123,7 +123,7 @@ section,
 }
 
 
-/* Hero */
+/* ===== HERO ===== */
 .hero {
   text-align: center;
   padding-top: 3rem;
@@ -217,7 +217,15 @@ button:hover,
   margin: 0;
 }
 
+/* ===== FAQ ===== */
 
+/* Preguntas */
+details {
+  border-bottom: 1px solid var(--color-surface);
+  padding: 0.75rem 0;
+}
 
-
+summary {
+  cursor: pointer;
+}
 
